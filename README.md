@@ -17,6 +17,31 @@
 - The source thesis should remain unchanged.
 - Citation audit findings are rough until manually verified.
 
+## Recommended Companion Skills
+
+This skill works better when the following Codex skills are available:
+
+- [`doc`](https://github.com/openai/skills/blob/main/skills/.curated/doc/SKILL.md) for `.docx` extraction, editing, rendering, and layout checks. Install with `$skill-installer doc`.
+- [`pdf`](https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKILL.md) for PDF extraction, rendered page review, and final artifact validation. Install with `$skill-installer pdf`.
+- `citation-management` for DOI or PMID checks, bibliography validation, and targeted source verification. If it is already installed in your Codex environment, use it alongside this skill. If not, install it from your preferred upstream with the [`skill-installer`](https://github.com/openai/skills/blob/main/skills/.system/skill-installer/SKILL.md) workflow.
+
+Useful links:
+
+- [OpenAI skills catalog](https://github.com/openai/skills)
+- [Skill installer documentation](https://github.com/openai/skills/blob/main/skills/.system/skill-installer/SKILL.md)
+
+Example install commands:
+
+```bash
+$skill-installer doc
+$skill-installer pdf
+
+# If citation-management is not already installed, use your chosen upstream:
+$skill-installer install <github-url-to-your-citation-management-skill>
+```
+
+After installing additional skills, restart Codex so they become available in new sessions.
+
 ## Dependencies
 
 Install the Python dependency used by the DOCX extractor:
