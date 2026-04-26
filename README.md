@@ -23,7 +23,7 @@ This skill works better when the following Codex skills are available:
 
 - [`doc`](https://github.com/openai/skills/blob/main/skills/.curated/doc/SKILL.md) for `.docx` extraction, editing, rendering, and layout checks. Install with `$skill-installer doc`.
 - [`pdf`](https://github.com/openai/skills/blob/main/skills/.curated/pdf/SKILL.md) for PDF extraction, rendered page review, and final artifact validation. Install with `$skill-installer pdf`.
-- `citation-management` for DOI or PMID checks, bibliography validation, and targeted source verification. If it is already installed in your Codex environment, use it alongside this skill. If not, install it from your preferred upstream with the [`skill-installer`](https://github.com/openai/skills/blob/main/skills/.system/skill-installer/SKILL.md) workflow.
+- [`citation-management`](https://smithery.ai/skills/davila7/citation-management) for DOI or PMID checks, bibliography validation, and targeted source verification. The published description and file layout appear to match this skill closely. If it is already installed in your Codex environment, use it alongside this skill. If not, you can install that public example directly.
 
 Useful links:
 
@@ -36,8 +36,8 @@ Example install commands:
 $skill-installer doc
 $skill-installer pdf
 
-# If citation-management is not already installed, use your chosen upstream:
-$skill-installer install <github-url-to-your-citation-management-skill>
+# Example external install for citation-management:
+npx @smithery/cli@latest skill add davila7/citation-management
 ```
 
 After installing additional skills, restart Codex so they become available in new sessions.
