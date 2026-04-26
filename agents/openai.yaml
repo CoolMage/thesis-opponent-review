@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Opponent Review"
+  short_description: "Evaluate theses and draft opponent reports"
+  default_prompt: "Use $thesis-opponent-review to evaluate this thesis and create an opponent report in the thesis language unless I request a different one."
